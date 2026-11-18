@@ -5,8 +5,7 @@ All notable changes to this package are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-Versions move in **lockstep** across every package in the NFT stack — see
-`okf/decisions/versioning.md` in the monorepo.
+Versions move in **lockstep** across every package in the NFT stack.
 
 ## [Unreleased]
 
@@ -26,7 +25,7 @@ First release. The metapackage and install entrypoint for the NFT storefront.
 ### Changed
 
 - Requirements on the other stack packages are pinned to `^1.0` rather than `*`, so a lockstep release
-  cannot resolve a next-major sibling against this one. See `okf/decisions/versioning.md`.
+  cannot resolve a next-major sibling against this one.
 
 ### Not included
 
