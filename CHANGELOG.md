@@ -24,13 +24,16 @@ First release. The metapackage and install entrypoint for the NFT storefront.
 
 ### Changed
 
+- **StoreInfo is part of the default install.** The stack requires `siteation/magento2-storeinfo` (the extra
+  store information fields), `siteation/magento2-storeinfo-menus` (footer link columns) and
+  `siteation/magento2-storeinfo-usps` (USP rows), so every Free install has them without asking.
 - Requirements on the other stack packages are pinned to `^1.0` rather than `*`, so a lockstep release
   cannot resolve a next-major sibling against this one.
 
 ### Not included
 
 These are deliberately optional add-ons and are **not** installed by the metapackage:
-`nebula/magento2-checkout-storeinfo`, `nebula/magento2-checkout-skin-shopify`, and the StoreInfo and
-payment-icon packages.
+`nebula/magento2-checkout-storeinfo`, `nebula/magento2-checkout-skin-shopify`, and the StoreInfo
+payments and payment-icon packages.
 
 [Unreleased]: https://github.com/Siteation/nebula-frontend/commits/main
